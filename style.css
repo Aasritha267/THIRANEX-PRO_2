@@ -1,0 +1,17 @@
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+input{
+    width:250px;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+}
+
+li{
+    margin:10px;
+}
